@@ -31,15 +31,6 @@ It demonstrates skills in writing test cases, checklists, bug reports, requireme
 
 ---
 
-## 🎯 What this repository shows
-- Ability to analyze requirements and identify inconsistencies (**Jira**)  
-- Writing structured **test cases** in **Test IT**, including pairwise testing  
-- Creating detailed **bug reports** with reproducible steps (**Jira, YouTrack**)  
-- Designing **checklists** for functional testing  
-- Performing **exploratory testing** (filtering, sorting, search)
-
----
-
 ## 🔧 Tools & Techniques
 - Test management systems: **Jira, YouTrack, Test IT**  
 - Test design techniques: equivalence partitioning, boundary values, pairwise testing, use cases  
